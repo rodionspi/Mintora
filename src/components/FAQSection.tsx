@@ -1,5 +1,6 @@
 import { ArrowUpRight, ArrowRight } from "lucide-react";
 import { useState } from "react";
+import { brand } from "@/config/brand";
 import { LayoutContainer } from "./LayoutContainer";
 
 function FAQItem({

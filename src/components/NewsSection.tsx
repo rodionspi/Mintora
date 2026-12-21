@@ -1,6 +1,9 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 
-import imgImage44 from "@/assets/11755838e0c7cde25df33596c535574113991e60.png";
+import imgReserves from "@/assets/news/reserves.svg";
+import imgNetworks from "@/assets/news/networks.svg";
+import imgPartnership from "@/assets/news/partnership.svg";
+import { brand } from "@/config/brand";
 import { LayoutContainer } from "./LayoutContainer";
 
 function NewsCard() {

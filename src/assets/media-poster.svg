@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <defs>
+    <linearGradient id="poster-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1D1D22"/>
+      <stop offset="1" stop-color="#060607"/>
+    </linearGradient>
+    <radialGradient id="poster-glow" cx="1010" cy="430" r="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E32829" stop-opacity="0.45"/>
+      <stop offset="0.5" stop-color="#A40808" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#A40808" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="poster-floor"><rect y="560" width="1440" height="340"/></clipPath>
+
+    <linearGradient id="rim" x1="72" y1="32" x2="440" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FF9192"/>
+      <stop offset="0.3" stop-color="#E32829"/>
+      <stop offset="0.68" stop-color="#A40808"/>
+      <stop offset="1" stop-color="#560202"/>
+    </linearGradient>
+    <linearGradient id="bevel" x1="440" y1="480" x2="72" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FF6B6D"/>
+      <stop offset="0.5" stop-color="#B10C0E"/>
+      <stop offset="1" stop-color="#5C0202"/>
+    </linearGradient>
+    <radialGradient id="face" cx="190" cy="150" r="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F0393B"/>
+      <stop offset="0.5" stop-color="#C01215"/>
+      <stop offset="1" stop-color="#780404"/>
+    </radialGradient>
+    <linearGradient id="silver" x1="150" y1="150" x2="370" y2="370" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.42" stop-color="#DADAE0"/>
+      <stop offset="0.5" stop-color="#9E9EA8"/>
+      <stop offset="0.62" stop-color="#C9C9D0"/>
+      <stop offset="1" stop-color="#F4F4F6"/>
+    </linearGradient>
+    <filter id="emboss" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#2A0000" flood-opacity="0.6"/>
+    </filter>
+  
+  </defs>
+  <rect width="1440" height="900" fill="url(#poster-bg)"/>
+  <rect width="1440" height="900" fill="url(#poster-glow)"/>
+  <g clip-path="url(#poster-floor)" stroke="#FFFFFF" stroke-opacity="0.07" fill="none"><path d="M720 560 L-1200 900"/><path d="M720 560 L-1020 900"/><path d="M720 560 L-840 900"/><path d="M720 560 L-660 900"/><path d="M720 560 L-480 900"/><path d="M720 560 L-300 900"/><path d="M720 560 L-120 900"/><path d="M720 560 L60 900"/><path d="M720 560 L240 900"/><path d="M720 560 L420 900"/><path d="M720 560 L600 900"/><path d="M720 560 L780 900"/><path d="M720 560 L960 900"/><path d="M720 560 L1140 900"/><path d="M720 560 L1320 900"/><path d="M720 560 L1500 900"/><path d="M720 560 L1680 900"/><path d="M720 560 L1860 900"/><path d="M720 560 L2040 900"/><path d="M720 560 L2220 900"/><path d="M720 560 L2400 900"/><path d="M720 560 L2580 900"/></g>
+  <g stroke="#FFFFFF" fill="none"><path d="M0 600H1440" stroke-opacity="0.05"/><path d="M0 632H1440" stroke-opacity="0.06"/><path d="M0 676H1440" stroke-opacity="0.07"/><path d="M0 736H1440" stroke-opacity="0.08"/><path d="M0 812H1440" stroke-opacity="0.09"/><path d="M0 900H1440" stroke-opacity="0.1"/></g>
+  
+  <g transform="translate(170 250)">
+    <rect width="440" height="84" rx="22" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <circle cx="44" cy="42" r="20" fill="#FFFFFF" fill-opacity="0.35"/>
+    <rect x="80" y="26" width="170" height="12" rx="6" fill="#FFFFFF" fill-opacity="0.55"/>
+    <rect x="80" y="48" width="110" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.25"/>
+    <rect x="320" y="34" width="90" height="16" rx="8" fill="#FFFFFF" fill-opacity="0.4"/>
+  </g>
+  
+  <g transform="translate(170 366)">
+    <rect width="440" height="84" rx="22" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <circle cx="44" cy="42" r="20" fill="#FFFFFF" fill-opacity="0.9"/>
+    <rect x="80" y="26" width="170" height="12" rx="6" fill="#FFFFFF" fill-opacity="0.55"/>
+    <rect x="80" y="48" width="110" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.25"/>
+    <rect x="320" y="34" width="90" height="16" rx="8" fill="#E32829" fill-opacity="0.95"/>
+  </g>
+  
+  <g transform="translate(170 482)">
+    <rect width="440" height="84" rx="22" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <circle cx="44" cy="42" r="20" fill="#FFFFFF" fill-opacity="0.35"/>
+    <rect x="80" y="26" width="170" height="12" rx="6" fill="#FFFFFF" fill-opacity="0.55"/>
+    <rect x="80" y="48" width="110" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.25"/>
+    <rect x="320" y="34" width="90" height="16" rx="8" fill="#FFFFFF" fill-opacity="0.4"/>
+  </g>
+  <path d="M630 408 C 700 408, 720 430, 780 430" fill="none" stroke="#FB5D5F" stroke-width="3" stroke-dasharray="8 10" stroke-linecap="round"/>
+  <ellipse cx="1010" cy="700" rx="170" ry="18" fill="#000000" opacity="0.55"/>
+  <g transform="translate(790 210) scale(0.859375)">
+
+  <!-- rim, bevel and face -->
+  <circle cx="256" cy="256" r="256" fill="url(#rim)"/>
+  <circle cx="256" cy="256" r="230" fill="url(#bevel)"/>
+  <circle cx="256" cy="256" r="220" fill="url(#face)"/>
+
+  <!-- engraved tick ring -->
+  <circle cx="256" cy="256" r="200" fill="none" stroke="#FFB3B4" stroke-opacity="0.35" stroke-width="10" stroke-dasharray="2.5 15"/>
+  <circle cx="256" cy="256" r="186" fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="2"/>
+
+  <!-- "M" monogram -->
+  <path filter="url(#emboss)" fill="url(#silver)" d="M146 356V156h46l64 88 64-88h46v200h-42V226l-68 92-68-92v130z"/>
+
+  <!-- soft gloss -->
+  <path d="M58 236A200 200 0 0 1 334 62A262 262 0 0 0 58 236Z" fill="#FFFFFF" opacity="0.12"/>
+</g>
+</svg>

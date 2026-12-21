@@ -1,4 +1,5 @@
-import imgMediaPoster from "@/assets/94270b917d16bca07241bdf77d6bacc386d766b3.png";
+import imgMediaPoster from "@/assets/media-poster.svg";
+import { brand } from "@/config/brand";
 import { LayoutContainer } from "./LayoutContainer";
 
 export function MediaMotionSection() {

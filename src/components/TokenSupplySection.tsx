@@ -1,3 +1,4 @@
+import { brand } from "@/config/brand";
 import { LayoutContainer } from "./LayoutContainer";
 
 export function TokenSupplySection() {

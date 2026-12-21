@@ -1,29 +1,9 @@
-import imgTelegramCloudDocument458795037694225358731 from "@/assets/d7341e3aac2f55f19103ed4c5b1e3722d56b8cdf.png";
 import svgPaths from "../imports/svg-grkv14oa4q";
-import { useEffect } from "react";
+import { brand } from "@/config/brand";
+import { Coin3D } from "./Coin3D";
 import { LayoutContainer } from "./LayoutContainer";
 
-const HERO_VIDEO_SRC = "/media/coin.webm";
-
 export function HeroSection() {
-
-  useEffect(() => {
-    const video = document.querySelector("video");
-
-    const tryPlay = () => {
-      if (!video) return;
-      video.muted = true;
-      const p = video.play();
-      if (p && p.catch) {
-        p.catch(() => {
-          setTimeout(tryPlay, 300);
-        });
-      }
-    };
-
-    tryPlay();
-  }, []);
-
   return (
     <section className="relative bg-[#050505] w-full overflow-hidden m-0">
       {/* Gradient Background */}
@@ -55,61 +35,41 @@ export function HeroSection() {
             {/* Badge */}
             <div className="inline-flex items-center justify-center px-5 py-2.5 rounded-md border border-[rgba(255,255,255,0.08)] mb-8 sm:mb-12 bg-[#A40808]/30">
               <p className="bg-gradient-to-r from-[#A40808] via-[#E32829] to-[#E32829] bg-clip-text font-['Inter_Tight'] font-bold text-transparent tracking-tight">
-                Life USD — The Living Dirham
+                {brand.token} — {brand.tagline}
               </p>
             </div>
 
             {/* Main Headline */}
             <h1 className="font-['Inter_Tight'] font-bold text-white text-[36px] sm:text-[62px] md:text-[64px] xl:text-[82px] leading-[1.12] md:leading-[1.15] lg:leading-[1.2] mb-5 xs:mb-6 sm:mb-8">
-              <span className="block bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">LUSD —</span>
-              <span className="block bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">Smart Money</span>
-              <span className="block bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">for the Digital</span>
-              <span className="block bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">Economy</span>
+              <span className="block bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">{brand.ticker} —</span>
+              <span className="block bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">The Euro,</span>
+              <span className="block bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">Rebuilt for</span>
+              <span className="block bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">the Internet</span>
             </h1>
 
             {/* Description */}
             <p className="font-['Inter_Tight'] font-bold opacity-80 text-white text-sm xs:text-base md:text-lg tracking-tight mb-12 sm:mb-12">
-              We are bringing currency to life by making <br />
-              the dirham digital<span className="font-['Inter_Tight'] font-normal">, stable, and accessible worldwide.</span>
+              Every {brand.ticker} is backed 1:1 by real euros <br />
+              in the bank<span className="font-['Inter_Tight'] font-normal">, and moves anywhere in seconds.</span>
             </p>
 
             {/* CTA Button */}
             <div className="w-full">
               <div className="flex flex-col max-[500px]:w-full sm:flex-row items-center justify-start gap-3 sm:gap-4">
                 <button className="inline-flex w-full sm:w-auto items-center justify-center gap-2.5 px-8 sm:px-20 py-7 sm:py-7 rounded-full bg-gradient-to-r from-[#A40808] to-[#FB5D5F] border backdrop-blur-xl hover:opacity-90 transition-all text-[14px] md:text-[16px] 2xl:text-[20px]">
-                  <span className="font-['Inter_Tight'] font-bold text-white tracking-tight">Get LUSD</span>
+                  <span className="font-['Inter_Tight'] font-bold text-white tracking-tight">Get {brand.ticker}</span>
                   <span className="font-['Inter_Tight'] font-bold text-white tracking-tight">→</span>
                 </button>
               </div>
             </div>
           </div>
 
-          {/* Right Column - Hero Image */}
-            {(() => {
-              const isSafari =
-              typeof navigator !== "undefined" && /^((?!chrome|android).)*safari/i.test(navigator.userAgent);
-              const videoSrc = isSafari ? "/media/coin.mp4" : HERO_VIDEO_SRC;
-
-              return (
-              <div className="flex md:hidden lg:flex flex-1 order-1 lg:order-2 w-full items-start justify-start">
-                <div className="w-full h-[280px] xs:h-[320px] sm:h-[420px] md:h-[480px] lg:h-[540px] lg:h-[640px] xl:h-[720px] relative rounded-[36px]">
-                <video
-                  className="w-full h-full object-contain"
-                  src={videoSrc}
-                  autoPlay
-                  loop
-                  preload="auto"
-                  muted
-                  playsInline
-                  disablePictureInPicture
-                  controls={false}
-                  controlsList="nodownload noremoteplayback"
-                  poster={imgTelegramCloudDocument458795037694225358731}
-                />
-                </div>
-              </div>
-              );
-            })()}
+          {/* Right Column - 3D coin */}
+          <div className="flex md:hidden lg:flex flex-1 order-1 lg:order-2 w-full items-start justify-start">
+            <div className="w-full h-[280px] xs:h-[320px] sm:h-[420px] md:h-[480px] lg:h-[540px] lg:h-[640px] xl:h-[720px] relative rounded-[36px] flex items-center justify-center">
+              <Coin3D className="w-[68%] max-w-[440px]" />
+            </div>
+          </div>
         </div>
       </LayoutContainer>
     </section>
