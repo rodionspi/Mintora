@@ -1,8 +1,9 @@
-import imgImage47 from "@/assets/322b105e1aed9e76761e74cae8947fb5d222d948.png";
-import imgImage48 from "@/assets/11c1e2d6b8be44a0338e840e11dc0757ff4b220c.png";
-import imgImage49 from "@/assets/a06ed4c12e5da47795392b5660811c425039a5c1.png";
-import imgImage50 from "@/assets/6ec9acda50fc3062ec28233f6567133ba1248650.png";
-import imgImage51 from "@/assets/e7e22ccb3058dab66ff3a6d7b91de939873d4815.png";
+import imgCirrova from "@/assets/expertise/cirrova.svg";
+import imgIronvale from "@/assets/expertise/ironvale.svg";
+import imgTokenwerk from "@/assets/expertise/tokenwerk.svg";
+import imgSolvane from "@/assets/expertise/solvane.svg";
+import imgArdmoor from "@/assets/expertise/ardmoor.svg";
+import { brand } from "@/config/brand";
 import { LayoutContainer } from "./LayoutContainer";
 
 function ExpertiseCard({

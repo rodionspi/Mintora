@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="rim" x1="72" y1="32" x2="440" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FF9192"/>
+      <stop offset="0.3" stop-color="#E32829"/>
+      <stop offset="0.68" stop-color="#A40808"/>
+      <stop offset="1" stop-color="#560202"/>
+    </linearGradient>
+    <linearGradient id="bevel" x1="440" y1="480" x2="72" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FF6B6D"/>
+      <stop offset="0.5" stop-color="#B10C0E"/>
+      <stop offset="1" stop-color="#5C0202"/>
+    </linearGradient>
+    <radialGradient id="face" cx="190" cy="150" r="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F0393B"/>
+      <stop offset="0.5" stop-color="#C01215"/>
+      <stop offset="1" stop-color="#780404"/>
+    </radialGradient>
+    <linearGradient id="silver" x1="150" y1="150" x2="370" y2="370" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.42" stop-color="#DADAE0"/>
+      <stop offset="0.5" stop-color="#9E9EA8"/>
+      <stop offset="0.62" stop-color="#C9C9D0"/>
+      <stop offset="1" stop-color="#F4F4F6"/>
+    </linearGradient>
+    <filter id="emboss" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#2A0000" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+
+  <!-- rim, bevel and face -->
+  <circle cx="256" cy="256" r="256" fill="url(#rim)"/>
+  <circle cx="256" cy="256" r="230" fill="url(#bevel)"/>
+  <circle cx="256" cy="256" r="220" fill="url(#face)"/>
+
+  <!-- engraved tick ring -->
+  <circle cx="256" cy="256" r="200" fill="none" stroke="#FFB3B4" stroke-opacity="0.35" stroke-width="10" stroke-dasharray="2.5 15"/>
+  <circle cx="256" cy="256" r="186" fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="2"/>
+
+  <!-- "M" monogram -->
+  <path filter="url(#emboss)" fill="url(#silver)" d="M146 356V156h46l64 88 64-88h46v200h-42V226l-68 92-68-92v130z"/>
+
+  <!-- soft gloss -->
+  <path d="M58 236A200 200 0 0 1 334 62A262 262 0 0 0 58 236Z" fill="#FFFFFF" opacity="0.12"/>
+</svg>

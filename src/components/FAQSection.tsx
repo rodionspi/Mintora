@@ -1,7 +1,6 @@
-import imgImage29 from "@/assets/d4a3bb8af7c03fe1f758d179a4288add19bf9857.png";
-import { ArrowUpRight, ArrowRight  } from 'lucide-react';
-import imgImage32 from "@/assets/a8cf9d6dfddedb7d932033c65926c753e14a7c47.png";
+import { ArrowUpRight, ArrowRight } from "lucide-react";
 import { useState } from "react";
+import { brand } from "@/config/brand";
 import { LayoutContainer } from "./LayoutContainer";
 
 function FAQItem({

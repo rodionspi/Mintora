@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="533" viewBox="0 0 800 533">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2E2E34"/>
+      <stop offset="1" stop-color="#111113"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="470" cy="260" r="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E32829" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#E32829" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FB5D5F"/>
+      <stop offset="1" stop-color="#A40808"/>
+    </linearGradient>
+    <linearGradient id="white" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="533" fill="url(#bg)"/>
+  <rect width="800" height="533" fill="url(#glow)"/>
+  <g stroke="#FFFFFF" stroke-opacity="0.06"><path d="M0 133H800M0 266H800M0 399H800M200 0V533M400 0V533M600 0V533"/></g>
+  <circle cx="335" cy="266" r="125" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.5" stroke-width="4"/>
+  <circle cx="465" cy="266" r="125" fill="#E32829" fill-opacity="0.18" stroke="url(#red)" stroke-width="4"/>
+  <g fill="#FFFFFF" fill-opacity="0.9">
+    <path d="M270 236l55-34 55 34z"/>
+    <rect x="280" y="246" width="14" height="54" rx="3"/>
+    <rect x="318" y="246" width="14" height="54" rx="3"/>
+    <rect x="356" y="246" width="14" height="54" rx="3"/>
+    <rect x="268" y="306" width="114" height="12" rx="4"/>
+  </g>
+  <circle cx="490" cy="266" r="44" fill="url(#red)"/>
+  <circle cx="490" cy="266" r="44" fill="none" stroke="#FFFFFF" stroke-opacity="0.4" stroke-width="3"/>
+  <path transform="translate(466 244) scale(0.22)" fill="#FFFFFF" d="M0 200V0h46l64 88 64-88h46v200h-42V70l-68 92-68-92v130z"/>
+  <path d="M372 400h56m-12-12 12 12-12 12" fill="none" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+</svg>
