@@ -1,4 +1,5 @@
-import imgBlazarex from "@/assets/b6505861110d2a35b2b764cc806ab94081a10611.png";
+import type { ReactNode } from "react";
+import { brand } from "@/config/brand";
 import { LayoutContainer } from "./LayoutContainer";
 
 const partners = Array.from({ length: 8 }, (_, index) => ({
