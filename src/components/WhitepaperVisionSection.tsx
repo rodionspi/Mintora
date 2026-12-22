@@ -45,10 +45,10 @@ export function WhitepaperVisionSection() {
           Whitepaper & Vision
         </h2>
         <p className="font-['Inter_Tight'] font-bold text-[#3b2c4a] text-[14px] sm:text-[16px] 2xl:text-[20px] mb-2 text-center w-[259px] sm:w-[496px] md:w-[605px] lg:w-[470px] 2xl:w-[646px] mx-auto">
-          More than a token — a living payment infrastructure.
+          More than a token — an open payment network.
         </p>
         <p className="font-['Inter_Tight'] font-normal text-[#403A42] text-[14px] lg:text-[16px] 2xl:text-[20px] tracking-tight mb-8 xs:mb-12 sm:mb-16 max-w-[760px] text-center  w-[259px] sm:w-[496px] md:w-[605px] lg:w-[470px] 2xl:w-[646px] mx-auto">
-          Life AED is part of the Blazare ecosystem, building a global payment network where tokenization connects banks, businesses, and users.
+          {brand.ticker} is part of the {brand.ecosystem}: an open settlement layer where banks, businesses and people move euros as easily as sending a message.
         </p>
         <div className="w-full">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-2">
