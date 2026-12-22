@@ -41,7 +41,7 @@ export function LegalAuditSection() {
         </h2>
 
         <p className="font-['Inter_Tight'] font-normal text-center mx-auto text-white text-[14px] lg:text-[16px] 2xl:text-[20px] tracking-tight mb-10 xs:mb-12 sm:mb-16 w-[191px] sm:w-[450px] 2xl:w-[466px]">
-          We openly publish all legal and technical documents to ensure full trust in Life USD.
+          We publish every legal and technical document openly, so trust in {brand.token} never has to be blind.
         </p>
 
         {/* Cards */}
@@ -59,8 +59,8 @@ export function LegalAuditSection() {
             <DocumentCard
               title={
                 <>
-                  Legal <br />
-                  Opinion (UAE)
+                  Monthly Reserve <br />
+                  Attestation
                 </>
               }
               size="large"
@@ -68,9 +68,8 @@ export function LegalAuditSection() {
             <DocumentCard 
             title={
                 <>
-                  Issuer's <br />
-                  Registration <br />
-                  Documents
+                  Issuer <br />
+                  Registration
                 </>
               }
               size="large" />

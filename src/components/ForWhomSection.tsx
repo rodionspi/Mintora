@@ -65,26 +65,26 @@ export function ForWhomSection() {
       title: "Individuals",
       description: (
         <>
-          Save and transfer money <span className="font-['Inter_Tight'] font-bold">without banking restrictions.</span>
+          Hold and send euros <span className="font-['Inter_Tight'] font-bold">anywhere, at any hour.</span>
         </>
       ),
-      cta: "How to Buy and Store LUSD →",
+      cta: `How to Buy and Store ${brand.ticker} →`,
     },
     {
       title: "Businesses",
       description: (
         <>
-          Conduct international transactions in cryptocurrency <span className="font-['Inter_Tight'] font-bold">while maintaining full legality and transparency.</span>
+          Settle international invoices on-chain <span className="font-['Inter_Tight'] font-bold">with full legal certainty and transparency.</span>
         </>
       ),
-      cta: "How to Accept LUSD →",
+      cta: `How to Accept ${brand.ticker} →`,
     },
     {
       title: "Exchanges & Agents",
       description: (
         <>
           <span className="font-['Inter_Tight'] font-bold">
-            Add Life AED to your platform <br />
+            Add {brand.ticker} to your platform <br />
           </span>
           and expand your clients' capabilities.
         </>
