@@ -1,31 +1,34 @@
 <div align="center">
 
-<img src="docs/assets/coin.webp" alt="LUSD coin" width="180" />
+<img src="docs/assets/coin.svg" alt="Mintora coin" width="160" />
 
-# 🪙 LUSD — Life USD
+# 🪙 Mintora Euro (MEUR)
 
-### 💎 Smart Money for the Digital Economy
+### 💶 The Euro, Rebuilt for the Internet
 
-**A single-page marketing site for LUSD — the "Living Dirham" — bringing currency to life by making the dirham digital, stable and accessible worldwide.**
+**A single-page landing page for Mintora Euro, a fictional euro-backed stablecoin. Designed and built as a front-end portfolio project.**
 
 [![React](https://img.shields.io/badge/React-18.3-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Vite](https://img.shields.io/badge/Vite-6.3-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-4.1-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
 
-[![Radix UI](https://img.shields.io/badge/Radix_UI-primitives-161618?style=flat-square&logo=radixui&logoColor=white)](https://www.radix-ui.com/)
 [![SWC](https://img.shields.io/badge/SWC-fast_refresh-F8C457?style=flat-square)](https://swc.rs/)
 ![Sections](https://img.shields.io/badge/sections-14-A40808?style=flat-square)
 ![Responsive](https://img.shields.io/badge/responsive-📱_💻_🖥️-E32829?style=flat-square)
+![3D coin](https://img.shields.io/badge/3D_coin-pure_CSS-FB5D5F?style=flat-square)
 
 🌍 **English** · [🇩🇪 Deutsch](README.de.md)
 
 </div>
 
+> [!NOTE]
+> **Mintora is a fictional brand.** The product, the ticker MEUR and every company, partner, figure and news item on the page were invented for this portfolio project. There is no real token and no financial service behind it.
+
 ---
 
 <div align="center">
-  <img src="docs/screenshots/hero.webp" alt="LUSD hero section" width="100%" />
+  <img src="docs/screenshots/hero.webp" alt="Mintora hero section" width="100%" />
 </div>
 
 ---
@@ -38,13 +41,14 @@
 | [📸 Gallery](#-gallery) | [📱 Responsive Design](#-responsive-design) |
 | [🚀 Quick Start](#-quick-start) | [🧰 Tech Stack](#-tech-stack) |
 | [📂 Project Structure](#-project-structure) | [🎨 Design System](#-design-system) |
-| [🔧 Configuration](#-configuration) | [📄 License & Credits](#-license--credits) |
+| [🏷️ Re-branding](#️-re-branding) | [🔧 Configuration](#-configuration) |
+| [📄 License & Credits](#-license--credits) | |
 
 ---
 
 ## ✨ About the Project
 
-**LUSD (Life USD)** is a stablecoin project pegged to the dirham. This repository holds its **public-facing landing page** — a single, continuously scrolling React application that walks a visitor from the first headline all the way to the call to action.
+**Mintora Euro (MEUR)** is an imagined stablecoin pegged 1:1 to the euro. This repository holds its **public-facing landing page**: a single, continuously scrolling React application that walks a visitor from the first headline all the way to the call to action.
 
 The page is built as **14 independent section components** stacked by a small orchestrator in [`App.tsx`](src/App.tsx). Each section is wrapped in a `SectionOverlap` container that gives the page its signature look: sections slide slightly **over** each other with rounded top corners and an ascending `z-index`, so the whole site reads like a deck of cards being dealt.
 
@@ -52,12 +56,12 @@ The page is built as **14 independent section components** stacked by a small or
 
 | | Feature | Description |
 |:-:|---|---|
-| 🎬 | **Motion-first hero** | A transparent, looping WebM of the 3D LUSD coin plays behind the headline — with an autoplay retry loop for restrictive browsers. |
+| 🪙 | **Pure-CSS 3D coin** | The hero coin is built from stacked CSS discs and an SVG face. It sways, floats and catches a moving sheen, with no video and no WebGL, and it holds still for `prefers-reduced-motion`. |
+| 🏷️ | **One-file branding** | Product name, ticker, tagline and price live in [`src/config/brand.ts`](src/config/brand.ts). Every section reads from there. |
 | 🃏 | **Overlapping sections** | Each block overlaps the previous one (`-mt-10` + `rounded-t-4xl` + stacked `z-index`) for a layered, tactile scroll. |
 | 🌗 | **Alternating light & dark** | Dark blocks (`#050505`) trade off with white blocks to keep the long page rhythmic and readable. |
-| 📱 | **Fully responsive** | A custom `xs` breakpoint plus a shared `LayoutContainer` scale padding from 16 px on phones to 160 px on ultrawide displays. |
-| ♾️ | **CSS marquee** | The partner logo strip loops endlessly on pure CSS keyframes — zero JavaScript, zero jank. |
-| 📐 | **Height-aware hero** | Media queries adapt the hero CTA spacing to the viewport **height** too, so short landscape phones stay usable. |
+| 📱 | **Fully responsive** | A shared `LayoutContainer` scales page padding from 16 px on phones to 160 px on ultrawide displays. |
+| ♾️ | **CSS marquee** | The partner strip loops endlessly on pure CSS keyframes. The logos are inline SVG, so the strip needs no image requests. |
 | 🧭 | **Anchor navigation** | The sticky header links straight to each section id with `scroll-mt-28` offsets so nothing hides behind the bar. |
 | ⚡ | **Instant dev loop** | Vite 6 + SWC give near-instant cold starts and hot module replacement. |
 
@@ -69,60 +73,60 @@ The 14 blocks below are rendered in this exact order by [`App.tsx`](src/App.tsx)
 
 | # | Section | `id` | Component | Theme | Purpose |
 |:-:|---|---|---|:-:|---|
-| 1 | 🎬 Hero | `hero` | [`HeroSection`](src/components/HeroSection.tsx) | 🌑 | Headline, coin video, primary CTA |
+| 1 | 🎬 Hero | `hero` | [`HeroSection`](src/components/HeroSection.tsx) | 🌑 | Headline, 3D coin, primary CTA |
 | 2 | 🪙 Token Supply | `token` | [`TokenSupplySection`](src/components/TokenSupplySection.tsx) | 🌑 | Peg, supply metrics, explorer link |
-| 3 | 💎 Core Benefits | `benefits` | [`CoreBenefitsSection`](src/components/CoreBenefitsSection.tsx) | ☀️ | Four reasons LUSD exists |
-| 4 | 🔐 Secure Transfer | `secure` | [`SecureTransferSection`](src/components/SecureTransferSection.tsx) | 🌑 | The STS zero-risk transfer model |
-| 5 | 🛒 How to Buy | `buy` | [`HowToBuySection`](src/components/HowToBuySection.tsx) | 🌑 | Crypto and fiat purchase paths |
+| 3 | 💎 Core Benefits | `benefits` | [`CoreBenefitsSection`](src/components/CoreBenefitsSection.tsx) | ☀️ | Four reasons MEUR exists |
+| 4 | 🔐 Mintora Shield | `secure` | [`SecureTransferSection`](src/components/SecureTransferSection.tsx) | 🌑 | Transfer protection features |
+| 5 | 🛒 How to Buy | `buy` | [`HowToBuySection`](src/components/HowToBuySection.tsx) | 🌑 | Crypto and SEPA purchase paths |
 | 6 | 👥 For Whom | `for-whom` | [`ForWhomSection`](src/components/ForWhomSection.tsx) | ☀️ | Individuals, businesses, exchanges |
 | 7 | 🤝 Ecosystem & Partners | `partners` | [`EcosystemPartnersSection`](src/components/EcosystemPartnersSection.tsx) | ☀️ | Infinite partner logo marquee |
-| 8 | 🌐 Global Expertise | `expertise` | [`GlobalExpertiseSection`](src/components/GlobalExpertiseSection.tsx) | 🌑 | Team credentials and background |
-| 9 | ⚖️ Legal & Audit | `legal` | [`LegalAuditSection`](src/components/LegalAuditSection.tsx) | 🌑 | Audit, legal opinion, registration |
+| 8 | 🌐 Team Expertise | `expertise` | [`GlobalExpertiseSection`](src/components/GlobalExpertiseSection.tsx) | 🌑 | Team background |
+| 9 | ⚖️ Legal & Audit | `legal` | [`LegalAuditSection`](src/components/LegalAuditSection.tsx) | 🌑 | Audit, reserve attestation, registration |
 | 10 | 📄 Whitepaper & Vision | `whitepaper` | [`WhitepaperVisionSection`](src/components/WhitepaperVisionSection.tsx) | ☀️ | Document download cards |
 | 11 | 🎥 Media & Motion | `media` | [`MediaMotionSection`](src/components/MediaMotionSection.tsx) | ☀️ | Explainer video block |
-| 12 | 📰 News & Transparency | `news` | [`NewsSection`](src/components/NewsSection.tsx) | 🌑 | Updates and market activity |
+| 12 | 📰 News & Transparency | `news` | [`NewsSection`](src/components/NewsSection.tsx) | 🌑 | News carousel |
 | 13 | ❓ FAQ | `faq` | [`FAQSection`](src/components/FAQSection.tsx) | 🌑 | Accordion of common questions |
-| 14 | 🚀 Join the Living Economy | `join` | [`JoinLivingEconomySection`](src/components/JoinLivingEconomySection.tsx) | 🌑 | Closing call to action |
+| 14 | 🚀 Join the Open Economy | `join` | [`JoinSection`](src/components/JoinSection.tsx) | 🌑 | Closing call to action |
 
-> 🧭 The sticky [`Header`](src/components/Header.tsx) appears from **1310 px** upward and links to `token`, `benefits`, `secure`, `buy`, `expertise`, `whitepaper` and `faq`.
+> 🧭 The sticky [`Header`](src/components/Header.tsx) appears from **1310 px** upward and links to `token`, `benefits`, `secure`, `buy`, `expertise`, `whitepaper` and `faq`. Below the last section, [`SiteFooter`](src/components/SiteFooter.tsx) states that the brand is fictional.
 
 ---
 
 ## 📸 Gallery
 
-### 🪙 Token Supply — live peg, on-chain proof
+### 🪙 Token Supply: peg and on-chain proof
 
 <img src="docs/screenshots/token.webp" alt="Token Supply Overview section" width="100%" />
 
-> Headline metrics, the current `Life USD = $1.001` peg, and a direct link into the blockchain explorer.
+> Headline metrics, the `Mintora Euro = € 1.000` peg and a direct link into the blockchain explorer.
 
 <br />
 
-### 💎 Core Benefits — why LUSD exists
+### 💎 Core Benefits: why MEUR exists
 
 <img src="docs/screenshots/benefits.webp" alt="Core Benefits section" width="100%" />
 
-> Four benefit cards on a bright panel: full backing, fast incident support, neutral jurisdiction and legal international settlements.
+> Four benefit cards on a bright panel: 1:1 euro reserves, settlement in seconds, built-in fraud response and business readiness.
 
 <br />
 
-### 🔐 Secure Transfer System (STS)
+### 🔐 Mintora Shield
 
-<img src="docs/screenshots/secure.webp" alt="Secure Transfer System section" width="100%" />
+<img src="docs/screenshots/secure.webp" alt="Mintora Shield section" width="100%" />
 
-> Three transfer methods presented as dark glass cards — the project's zero-risk transfer promise.
+> Three transfer protection features presented as dark glass cards.
 
 <br />
 
-### 🛒 How to Buy — crypto or fiat
+### 🛒 How to Buy: crypto or SEPA
 
 <img src="docs/screenshots/buy.webp" alt="How to Buy section" width="100%" />
 
-> Two side-by-side paths, each a vertical step list with dot markers and a connector line: swap USDT/USDC on a partner DEX, or wire fiat and receive tokens in your wallet.
+> Two side-by-side paths, each a vertical step list with dot markers and a connector line: swap a stablecoin on a partner DEX, or send a SEPA transfer and receive tokens in your wallet.
 
 <br />
 
-### 👥 For Whom — three audiences
+### 👥 For Whom: three audiences
 
 <img src="docs/screenshots/for-whom.webp" alt="For Whom section" width="100%" />
 
@@ -130,11 +134,11 @@ The 14 blocks below are rendered in this exact order by [`App.tsx`](src/App.tsx)
 
 <br />
 
-### 🌐 Global Expertise — the team behind it
+### 🌐 Team Expertise
 
-<img src="docs/screenshots/expertise.webp" alt="Global Expertise section" width="100%" />
+<img src="docs/screenshots/expertise.webp" alt="Team Expertise section" width="100%" />
 
-> A credentials list rendered as logo rows — Microsoft, GE, Blazarex, RWE, INSEAD.
+> A credentials list with custom SVG icon tiles for five fictional companies.
 
 <br />
 
@@ -142,7 +146,7 @@ The 14 blocks below are rendered in this exact order by [`App.tsx`](src/App.tsx)
 
 <img src="docs/screenshots/partners.webp" alt="Ecosystem and Partners section" width="100%" />
 
-> An infinite CSS marquee of partner logos, running edge to edge.
+> An infinite CSS marquee of fictional partner marks, running edge to edge.
 
 <br />
 
@@ -150,7 +154,7 @@ The 14 blocks below are rendered in this exact order by [`App.tsx`](src/App.tsx)
 
 <img src="docs/screenshots/legal.webp" alt="Legal and Audit section" width="100%" />
 
-> Smart contract audit report, UAE legal opinion and issuer registration — published openly.
+> Smart contract audit, monthly reserve attestation and issuer registration, published openly.
 
 <br />
 
@@ -162,17 +166,25 @@ The 14 blocks below are rendered in this exact order by [`App.tsx`](src/App.tsx)
 
 <br />
 
+### 📰 News & Transparency
+
+<img src="docs/screenshots/news.webp" alt="News and Transparency section" width="100%" />
+
+> Data-driven news cards with tag, date and SVG cover art. Below `xl` they turn into a snap-scrolling carousel with arrow buttons.
+
+<br />
+
 ### ❓ FAQ
 
 <img src="docs/screenshots/faq.webp" alt="FAQ section" width="100%" />
 
-> A minimal accordion answering the three questions every visitor asks first.
+> A minimal accordion that answers the first questions a visitor has, including whether the product is real.
 
 <br />
 
-### 🚀 Join the Living Economy
+### 🚀 Join the Open Economy
 
-<img src="docs/screenshots/join.webp" alt="Join the Living Economy closing section" width="100%" />
+<img src="docs/screenshots/join.webp" alt="Join the Open Economy closing section" width="100%" />
 
 > The closing call to action, with both the purchase and the contact path.
 
@@ -188,22 +200,21 @@ The layout is built mobile-first and verified from **375 px phones** all the way
   <img src="docs/screenshots/m-buy.webp" alt="Mobile how to buy" width="30%" />
 </div>
 
-<div align="center"><sub>📱 iPhone-class viewport (390 × 844) — hero, benefits and purchase flow</sub></div>
+<div align="center"><sub>📱 iPhone-class viewport (390 × 844): hero, benefits and purchase flow</sub></div>
 
 <br />
 
-**Breakpoints** — a custom `xs` step is added on top of the Tailwind defaults:
+**Breakpoints**: the Tailwind defaults, plus a few arbitrary steps such as `min-[1310px]` (sticky header) and `min-[1670px]` (news cards):
 
 | Token | Width | Target |
 |---|---|---|
-| `xs` | `480px` | 📱 Phones in landscape / small devices |
 | `sm` | `640px` | 📱 Small tablets |
 | `md` | `768px` | 📔 Tablets |
 | `lg` | `1024px` | 💻 Laptops |
 | `xl` | `1280px` | 🖥️ Desktops |
 | `2xl` | `1536px` | 🖥️ Large desktops |
 
-**Horizontal rhythm** — every section shares one [`LayoutContainer`](src/components/LayoutContainer.tsx), so page padding scales in a single place:
+**Horizontal rhythm**: every section shares one [`LayoutContainer`](src/components/LayoutContainer.tsx), so page padding scales in a single place:
 
 ```
  16px  →   60px   →   80px   →  160px
@@ -222,11 +233,11 @@ The layout is built mobile-first and verified from **375 px phones** all the way
 ### ⚡ Installation
 
 ```bash
-git clone https://github.com/rodionspi/LUSD.git
+git clone https://github.com/rodionspi/mintora-landing.git
 ```
 
 ```bash
-cd LUSD && npm install
+cd mintora-landing && npm install
 ```
 
 ### 🔥 Development
@@ -262,7 +273,7 @@ npx vite preview --outDir build
 
 ## 🧰 Tech Stack
 
-### 🏗️ Core stack — what the page actually runs on
+### 🏗️ Core stack: what the page actually runs on
 
 <div align="center">
 
@@ -277,17 +288,17 @@ npx vite preview --outDir build
 
 </div>
 
-**Typography** — [Inter Tight](https://fonts.google.com/specimen/Inter+Tight) and [Roboto](https://fonts.google.com/specimen/Roboto), loaded from Google Fonts with `preconnect` hints in [`index.html`](index.html).
+**Typography**: [Inter Tight](https://fonts.google.com/specimen/Inter+Tight) and [Roboto](https://fonts.google.com/specimen/Roboto), loaded from Google Fonts with `preconnect` hints in [`index.html`](index.html).
 
-### 📦 Installed and ready — not yet wired up
+### 📦 Installed and ready, not yet wired up
 
-`package.json` also ships the full **shadcn/ui** dependency set. Nothing under `src/` imports these yet, so they add no weight to the bundle — they are there so UI work can start without another install round:
+`package.json` also ships the full **shadcn/ui** dependency set. Nothing under `src/` imports these yet, so they add no weight to the bundle. They are there so UI work can start without another install round:
 
 <div align="center">
 
 | Package | For |
 |---|---|
-| 🧱 [Radix UI](https://www.radix-ui.com/) *(28 primitives)* | Accessible dialog, accordion, tabs, tooltip, select… |
+| 🧱 [Radix UI](https://www.radix-ui.com/) *(26 primitives)* | Accessible dialog, accordion, tabs, tooltip, select… |
 | 📊 [Recharts](https://recharts.org) | Charts and data visualisation |
 | 🎠 [Embla Carousel](https://www.embla-carousel.com/) | Touch-friendly sliders |
 | 📝 [react-hook-form](https://react-hook-form.com) · [input-otp](https://input-otp.rodz.dev/) | Forms and OTP inputs |
@@ -298,47 +309,60 @@ npx vite preview --outDir build
 
 </div>
 
-> 💡 Running `npm prune` will **not** drop these — remove them from `package.json` first if you want a leaner install.
+> 💡 Running `npm prune` will **not** drop these. Remove them from `package.json` first if you want a leaner install.
 
 ---
 
 ## 📂 Project Structure
 
 ```
-LUSD/
-├── 📄 index.html                  # Entry HTML · fonts · #root
+mintora-landing/
+├── 📄 index.html                  # Entry HTML · meta · favicon · fonts · #root
 ├── ⚙️  vite.config.ts              # Plugins · aliases · port 3000 · outDir build/
-├── 🎨 tailwind.config.ts          # Custom xs breakpoint + Tailwind defaults
+├── 🎨 tailwind.config.ts          # v3-style config (not loaded by Tailwind v4)
 ├── 🔷 tsconfig.json               # strict TS · "@/*" → "./src/*"
 │
 ├── 📁 public/
-│   └── 🎬 media/coin.webm         # Transparent 3D coin loop (hero + header)
+│   └── 🪙 favicon.svg             # Coin favicon
+│
+├── 📁 docs/                       # README assets: animated coin + screenshots
 │
 └── 📁 src/
     ├── 🚀 main.tsx                # createRoot → <App />
-    ├── 🧩 App.tsx                 # Section registry + SectionOverlap wrapper
+    ├── 🧩 App.tsx                 # Section registry + SectionOverlap wrapper + footer
+    │
+    ├── 📁 config/
+    │   └── 🏷️ brand.ts             # Name, ticker, tagline, price: re-brand here
     │
     ├── 📁 components/             # One file per page section
     │   ├── 🧭 Header.tsx                    # Sticky nav (≥ 1310px)
-    │   ├── 🎬 HeroSection.tsx               # Headline + coin video + CTA
+    │   ├── 🏷️ BrandLogo.tsx                 # Coin mark + wordmark
+    │   ├── 🪙 Coin3D.tsx                    # Pure-CSS 3D coin
+    │   ├── 🎬 HeroSection.tsx               # Headline + 3D coin + CTA
     │   ├── 🪙 TokenSupplySection.tsx        # Peg, supply metrics, explorer link
     │   ├── 💎 CoreBenefitsSection.tsx       # 4 benefit cards
-    │   ├── 🔐 SecureTransferSection.tsx     # STS — 3 transfer methods
-    │   ├── 🛒 HowToBuySection.tsx           # Crypto & fiat purchase paths
+    │   ├── 🔐 SecureTransferSection.tsx     # Mintora Shield: 3 protection features
+    │   ├── 🛒 HowToBuySection.tsx           # Crypto & SEPA purchase paths
     │   ├── 👥 ForWhomSection.tsx            # Individuals · Businesses · Exchanges
-    │   ├── 🤝 EcosystemPartnersSection.tsx  # Infinite partner marquee
-    │   ├── 🌐 GlobalExpertiseSection.tsx    # Team credentials
-    │   ├── ⚖️  LegalAuditSection.tsx         # Audit · legal opinion · registration
+    │   ├── 🤝 EcosystemPartnersSection.tsx  # Infinite partner marquee (inline SVG)
+    │   ├── 🌐 GlobalExpertiseSection.tsx    # Team background
+    │   ├── ⚖️  LegalAuditSection.tsx         # Audit · attestation · registration
     │   ├── 📄 WhitepaperVisionSection.tsx   # Document download cards
     │   ├── 🎥 MediaMotionSection.tsx        # Explainer video block
-    │   ├── 📰 NewsSection.tsx               # News & transparency cards
+    │   ├── 📰 NewsSection.tsx               # Data-driven news cards
     │   ├── ❓ FAQSection.tsx                # Accordion
-    │   ├── 🚀 JoinLivingEconomySection.tsx  # Closing CTA
+    │   ├── 🚀 JoinSection.tsx               # Closing CTA
+    │   ├── 🦶 SiteFooter.tsx                # Fictional-brand notice
     │   └── 📐 LayoutContainer.tsx           # Shared responsive padding
     │
-    ├── 📁 assets/                 # Section imagery & 3D renders (PNG)
+    ├── 📁 assets/
+    │   ├── 📁 brand/              # Coin artwork (SVG)
+    │   ├── 📁 expertise/          # Icon tiles of the fictional companies (SVG)
+    │   ├── 📁 news/               # News cover art (SVG)
+    │   ├── 🎞️ media-poster.svg    # Poster for the video block
+    │   └── 🖼️ *.png               # 3D card illustration
     ├── 📁 imports/                # Exported Figma SVG path data
-    └── 📁 styles/style.css        # Tailwind entry + keyframes + base font
+    └── 📁 styles/style.css        # Tailwind entry + keyframes + 3D coin
 ```
 
 ---
@@ -349,9 +373,9 @@ LUSD/
 
 | Swatch | Hex | Role |
 |:-:|---|---|
-| 🔴 | `#A40808` | Primary brand red — gradient start, accents |
-| 🔥 | `#E32829` | Signal red — arrows, hover, highlights |
-| 🌸 | `#FB5D5F` | Light red — CTA gradient end |
+| 🔴 | `#A40808` | Primary brand red: gradient start, accents |
+| 🔥 | `#E32829` | Signal red: arrows, hover, highlights |
+| 🌸 | `#FB5D5F` | Light red: CTA gradient end |
 | ⚫ | `#050505` | Section background (dark blocks) |
 | ⬛ | `#000000` | Page background |
 | ⬜ | `#FFFFFF` | Light blocks, primary text on dark |
@@ -359,27 +383,40 @@ LUSD/
 
 ### ✍️ Typography
 
-- **Display & body** — `Inter Tight`, weight `700` as the global default
-- **Secondary** — `Roboto`
-- **Hero scale** — `36px` → `62px` → `64px` → `82px` across breakpoints
+- **Display & body**: `Inter Tight`, weight `700` as the global default
+- **Secondary**: `Roboto`
+- **Hero scale**: `36px` → `62px` → `64px` → `82px` across breakpoints
 - Headlines use `bg-clip-text` gradients from white to grey for a metallic finish
+
+### 🪙 The 3D coin
+
+[`Coin3D`](src/components/Coin3D.tsx) stacks 18 discs along the Z axis to form the edge and puts the SVG face on top. A `repeating-conic-gradient` on the discs draws the milled rim. Depth is set in container query units (`cqi`), so the coin keeps its proportions at every size.
+
+```css
+.coin-edge {
+  /* --layer runs from 0 (back) to 1 (front) */
+  transform: translateZ(calc((var(--layer) - 0.5) * 7cqi));
+  background: repeating-conic-gradient(#b5100f 0deg 2deg, #6e0405 2deg 4deg);
+}
+```
 
 ### 🎞️ Animation & layout helpers
 
-Everything lives as plain CSS in [`style.css`](src/styles/style.css) — no animation library, no scroll listeners.
+Everything lives as plain CSS in [`style.css`](src/styles/style.css), with no animation library and no scroll listeners.
 
 | Class | Behaviour | Status |
 |---|---|:-:|
+| `.coin-*` | 3D coin: `9s` sway, `6s` float, sheen sweep, contact shadow | ✅ in use |
 | `.partners-carousel` | `20s` linear ∞ marquee, `width: max-content` | ✅ in use |
 | `.buy-connector-line` | Positions the vertical step connector in *How to Buy* | ✅ in use |
-| `.hero-cta-spacing` | Five `max-height` queries (830 → 520 px) that tighten hero CTA spacing on short screens | ✅ in use |
+| `.hero-cta-spacing` | Five `max-height` queries (830 → 520 px) that tighten hero CTA spacing on short screens | 💤 defined, unused |
 | `.forwhom-marquee` | `24s` linear ∞ marquee | 💤 defined, unused |
 | `.animate-slide-left` | `8s` linear ∞ ticker | 💤 defined, unused |
 
 ### 🧱 The overlap effect
 
 ```tsx
-// App.tsx — every section but the first pulls up and stacks over its predecessor.
+// App.tsx: every section but the first pulls up and stacks over its predecessor.
 // hero, partners and media opt out of the rounded top edge.
 const rounded = ["media", "partners", "hero"].includes(sectionKey) ? "" : "rounded-t-4xl";
 
@@ -390,14 +427,27 @@ style={{ zIndex: index + 1 }}
 
 ---
 
+## 🏷️ Re-branding
+
+The brand is deliberately kept in a few places so it can be swapped quickly:
+
+| What | Where |
+|---|---|
+| Name, token, ticker, tagline, ecosystem, price | [`src/config/brand.ts`](src/config/brand.ts) |
+| Coin artwork | [`src/assets/brand/coin.svg`](src/assets/brand/coin.svg) (copied to `public/favicon.svg` and `docs/assets/coin.svg`) |
+| Page title and meta description | [`index.html`](index.html) |
+| Section copy, figures and news | The data arrays at the top of each section component |
+
+---
+
 ## 🔧 Configuration
 
 ### 🛣️ Path alias
 
-Import anything under `src/` with the `@` prefix — configured in both [`vite.config.ts`](vite.config.ts) and [`tsconfig.json`](tsconfig.json):
+Import anything under `src/` with the `@` prefix, configured in both [`vite.config.ts`](vite.config.ts) and [`tsconfig.json`](tsconfig.json):
 
 ```tsx
-import logo from "@/assets/b6505861110d2a35b2b764cc806ab94081a10611.png";
+import { brand } from "@/config/brand";
 ```
 
 ### 🖥️ Dev server
@@ -424,19 +474,21 @@ This repository does not currently ship a license file, so **all rights are rese
 
 Third-party material, as recorded in [`src/Attributions.md`](src/Attributions.md):
 
-- 🧱 Components from [**shadcn/ui**](https://ui.shadcn.com/) — [MIT](https://github.com/shadcn-ui/ui/blob/main/LICENSE.md)
-- 📷 Photography from [**Unsplash**](https://unsplash.com) — [Unsplash License](https://unsplash.com/license)
-- 🔤 Fonts from [**Google Fonts**](https://fonts.google.com) — Inter Tight & Roboto ([OFL](https://openfontlicense.org/))
+- 🔤 Fonts from [**Google Fonts**](https://fonts.google.com): Inter Tight & Roboto ([OFL](https://openfontlicense.org/))
+- 🎯 Icons from [**lucide**](https://lucide.dev) ([ISC](https://github.com/lucide-icons/lucide/blob/main/LICENSE))
+- 🧱 Scaffold from a Figma Make export with the [**shadcn/ui**](https://ui.shadcn.com/) dependency set ([MIT](https://github.com/shadcn-ui/ui/blob/main/LICENSE.md))
+
+Mintora, MEUR and all company names on the page are fictional. Any resemblance to real organisations is coincidental.
 
 ---
 
 <div align="center">
 
-<img src="docs/assets/coin-static.png" alt="LUSD coin" width="90" />
+<img src="docs/assets/coin.svg" alt="Mintora coin" width="90" />
 
-### 💫 Join the Living Economy
+### 💫 Join the Open Economy
 
-**Connect to a new payment infrastructure where money lives on the blockchain.**
+**Plug into a new payment network where euros move at internet speed.**
 
 Built with ❤️ and ⚛️ React · [🇩🇪 Deutsche Version](README.de.md)
 

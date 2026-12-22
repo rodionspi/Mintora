@@ -1,5 +1,5 @@
 {
-      "name": "Single Page Application Design",
+      "name": "mintora-landing",
       "version": "0.1.0",
       "private": true,
       "dependencies": {
@@ -55,6 +55,7 @@
             "autoprefixer": "^10.4.23",
             "postcss": "^8.5.6",
             "tailwindcss": "^4.1.18",
+            "typescript": "^7.1.2",
             "vite": "6.3.5"
       },
       "scripts": {

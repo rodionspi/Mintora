@@ -23,21 +23,15 @@ function BuyMethodCard({
           <div className="relative space-y-6 mb-6 xs:mb-8 w-[200px] h-auto 2xl:w-[250px]">
             {steps.map((step, index) => (
               <div key={index} className="relative flex items-start gap-4">
-                
-                {/* Dot and connector line */}
                 <div className="relative flex flex-col items-center flex-shrink-0 pt-2">
-                  {/* Dot */}
                   <div className="w-[11px] h-[11px] rounded-full bg-white z-10" />
-                  
-                  {/* Line: only drawn when this is NOT the last step */}
                   {index < steps.length - 1 && (
                     <div
                       className="absolute top-3 bottom-[-70px] xl:bottom-[-70px] 2xl:bottom-[-75px] w-[3px] bg-white buy-connector-line"
                     />
                   )}
                 </div>
-
-                {/* Text */}
+            
                 <p className="font-['Inter_Tight'] font-bold opacity-80 text-white text-[16px] 2xl:text-[20px] tracking-tight">
                   {step.boldPart ? (
                     <>
@@ -69,7 +63,6 @@ function BuyMethodCard({
 export function HowToBuySection() {
   return (
     <section className="relative bg-[#050505] rounded-t-4xl py-16 sm:py-24 overflow-hidden m-0">
-     {/* Gradient Background */}
       <div className="absolute inset-0 bg-black opacity-20">
         <div className="absolute inset-0">
           <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 1605 1390">
@@ -101,7 +94,6 @@ export function HowToBuySection() {
           There are<span className="font-['Inter_Tight'] font-bold"> two ways to buy:</span>
         </p>
 
-        {/* Buy Methods Grid */}
         <div className="w-full">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-2">
             <BuyMethodCard
