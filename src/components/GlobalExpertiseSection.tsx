@@ -31,42 +31,43 @@ function ExpertiseCard({
 }
 
 export function GlobalExpertiseSection() {
+  // Fictional companies; any resemblance to real organisations is coincidental.
   const companies = [
     {
-      company: "Microsoft",
+      company: "Cirrova Cloud",
       description: "Experts in cloud solutions and cybersecurity.",
-      logo: imgImage47,
+      logo: imgCirrova,
     },
     {
       company: (
         <>
-          GE (General <br />
-          Electric)
+          Ironvale <br />
+          Industries
         </>
       ),
       description: "Specialists in infrastructure and risk management.",
-      logo: imgImage48,
+      logo: imgIronvale,
     },
     {
-      company: "Blazarex",
+      company: "Tokenwerk",
       description: "Leading architects of tokenization systems.",
-      logo: imgImage49,
+      logo: imgTokenwerk,
     },
     {
-      company: "RWE",
+      company: "Solvane Energy",
       description: "Experts in sustainable energy and financial models.",
-      logo: imgImage50,
+      logo: imgSolvane,
     },
     {
       company: (
         <>
-          INSEAD <br />
+          Ardmoor <br />
           Executive <br />
-          MBA Alumn
+          MBA Alumni
         </>
       ),
       description: "International strategic management and finance.",
-      logo: imgImage51,
+      logo: imgArdmoor,
     },
   ];
 
@@ -98,18 +99,18 @@ export function GlobalExpertiseSection() {
           {/* Left Column */}
           <div>
             <h2 className="font-['Inter_Tight'] font-bold bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent mb-5 xs:mb-6 sm:mb-8 text-[36px] sm:text-[62px] md:text-[64px] xl:text-[82px] leading-[1.12] sm:leading-[1.2]">
-              Global expertise, <br />
+              Proven expertise, <br />
               <span className="bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">
-                united by innovation.
+                built for trust.
               </span>
             </h2>
 
             <div className="font-['Inter_Tight'] font-medium text-white text-[14px] sm:text-[16px] 2xl:text-[20px] tracking-tight mb-8 xs:mb-10 sm:mb-12 max-w-[505px]">
               <p className="font-['Inter_Tight'] font-bold mb-4">
-                Our team is formed by specialists behind some of the world's largest financial and technological projects:
+                Our team brings experience from leading players in cloud, infrastructure, energy and finance:
               </p>
               <p>
-                The Life AED team combines the experience of corporate giants and fast-growing startups to build a new digital currency ecosystem.
+                The {brand.name} team combines the discipline of large enterprises with the speed of startups to build a new kind of digital euro.
               </p>
             </div>
 
