@@ -14,8 +14,8 @@ import { NewsSection } from "./components/NewsSection";
 import { FAQSection } from "./components/FAQSection";
 import { WhitepaperVisionSection } from "./components/WhitepaperVisionSection";
 import { MediaMotionSection } from "./components/MediaMotionSection";
-// import { JoinSection } from "./components/JoinSection";
-// import { SiteFooter } from "./components/SiteFooter";
+import { JoinSection } from "./components/JoinSection";
+import { SiteFooter } from "./components/SiteFooter";
 
 export default function App() {
   const sections = [
@@ -32,7 +32,7 @@ export default function App() {
     { key: "media", element: <MediaMotionSection /> },
     { key: "news", element: <NewsSection /> },
     { key: "faq", element: <FAQSection /> },
-    // { key: "join", element: <JoinSection /> },
+    { key: "join", element: <JoinSection /> },
   ];
 
   return (
@@ -48,7 +48,7 @@ export default function App() {
           {section.element}
         </SectionOverlap>
       ))}
-      {/* <SiteFooter /> */}
+      <SiteFooter />
     </div>
   );
 }
