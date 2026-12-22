@@ -24,12 +24,12 @@ function BuyMethodCard({
             {steps.map((step, index) => (
               <div key={index} className="relative flex items-start gap-4">
                 
-                {/* Контейнер для точки и линии */}
+                {/* Dot and connector line */}
                 <div className="relative flex flex-col items-center flex-shrink-0 pt-2">
-                  {/* Точка */}
+                  {/* Dot */}
                   <div className="w-[11px] h-[11px] rounded-full bg-white z-10" />
                   
-                  {/* Линия: рисуется только если это НЕ последний элемент */}
+                  {/* Line: only drawn when this is NOT the last step */}
                   {index < steps.length - 1 && (
                     <div
                       className="absolute top-3 bottom-[-70px] xl:bottom-[-70px] 2xl:bottom-[-75px] w-[3px] bg-white buy-connector-line"
@@ -37,7 +37,7 @@ function BuyMethodCard({
                   )}
                 </div>
 
-                {/* Текст */}
+                {/* Text */}
                 <p className="font-['Inter_Tight'] font-bold opacity-80 text-white text-[16px] 2xl:text-[20px] tracking-tight">
                   {step.boldPart ? (
                     <>
@@ -54,7 +54,7 @@ function BuyMethodCard({
           </div>
 
           <button className="font-['Inter_Tight'] font-bold text-white text-base sm:text-lg underline decoration-solid tracking-tight hover:opacity-80 transition-opacity">
-            Buy Life USD→
+            Buy {brand.ticker} →
           </button>
         </div>
         {/* Right Image */}
@@ -94,7 +94,7 @@ export function HowToBuySection() {
         {/* Header */}
         <h2 className="font-['Inter_Tight'] font-bold text-center mb-4 xs:mb-6 text-[36px] sm:text-[62px] md:text-[64px] xl:text-[82px] leading-[1.12] sm:leading-[1.2]">
           <span className="bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">How to Buy </span>
-          <span className="bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">Life AED</span>
+          <span className="bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">{brand.ticker}</span>
         </h2>
 
         <p className="font-['Inter_Tight'] font-normal text-center mx-auto text-white text-[14px] lg:text-[16px] 2xl:text-[20px] tracking-tight mb-8 xs:mb-10 sm:mb-16 max-w-[420px]">
@@ -108,14 +108,14 @@ export function HowToBuySection() {
               title="With cryptocurrency"
               steps={[
                 { text: "Go to a partner DEX or exchange.", boldPart: "DEX or exchange" },
-                { text: "Swap USDT/USDC for Life USD.", boldPart: "Swap" },
+                { text: `Swap any major stablecoin for ${brand.ticker}.`, boldPart: "Swap" },
               ]}
             />
             <BuyMethodCard
               title="With fiat"
               steps={[
-                { text: "Make a bank transfer in suitable currency", boldPart: "Make a bank transfer" },
-                { text: "Receive Life AED to your wallet", boldPart: "Receive Life AED" },
+                { text: "Send a SEPA transfer from your bank account.", boldPart: "Send a SEPA transfer" },
+                { text: `Receive ${brand.ticker} in your wallet.`, boldPart: `Receive ${brand.ticker}` },
               ]}
             />
           </div>
