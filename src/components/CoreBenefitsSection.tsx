@@ -26,43 +26,45 @@ function BenefitCard({ title, description, image }: { title: string | React.Reac
 export function CoreBenefitsSection() {
   const benefits = [
     {
-      title: "100% backed and fully transparent",
+      title: "1:1 Backed by Euro Reserves",
       description: (
         <>
           <p>
-            We respond instantly and <span className="font-['Inter_Tight'] font-bold">can quickly resolve emerging issues.</span> 
-In case of fraud or theft, we can promptly block compromised assets
+            Every {brand.ticker} is matched by one euro held in segregated bank accounts.{" "}
+            <span className="font-['Inter_Tight'] font-bold">Reserves are attested every month.</span>
           </p>
         </>
       ),
     },
     {
-      title: "Fast Incident Support",
+      title: "Settles in Seconds",
       description: (
         <>
           <p>
-            We respond instantly and <span className="font-['Inter_Tight'] font-bold">can quickly resolve emerging issues.</span> In case of fraud or theft, we can promptly
-             block compromised assets.
+            Send money across borders <span className="font-['Inter_Tight'] font-bold">in under three seconds, 24/7</span>,
+            with no cut-off times and no correspondent banks.
           </p>
         </>
       ),
     },
     {
-      title: "Neutral Jurisdiction",
+      title: "Fraud Response Built In",
       description: (
         <>
           <p>
-            Reserves are held in UAE banks, avoiding U.S. <span className="font-['Inter_Tight'] font-bold">political and regulatory risks</span>.
+            Our response team <span className="font-['Inter_Tight'] font-bold">reacts within minutes.</span> If funds are
+            stolen, affected tokens can be frozen before they move on.
           </p>
         </>
       ),
     },
     {
-      title: "Legal International Settlements",
+      title: "Ready for Business",
       description: (
         <>
           <p>
-            Life USD enables businesses to conduct <span className="font-['Inter_Tight'] font-bold">crypto payments</span> <span className="font-['Inter_Tight'] font-bold">with full legal protection.</span>
+            Pay suppliers, collect invoices and run payroll in {brand.ticker}{" "}
+            <span className="font-['Inter_Tight'] font-bold">with full accounting and audit trails.</span>
           </p>
         </>
       ),
@@ -78,7 +80,7 @@ In case of fraud or theft, we can promptly block compromised assets
         </h2>
 
         <p className="font-['Inter_Tight'] mx-auto font-bold text-center opacity-80 text-[#08020f] text-[14px] lg:text-[16px] 2xl:text-[20px] tracking-tight mb-8 xs:mb-10 sm:mb-16 max-w-[800px]">
-          Life AED connects the physical and digital sectors<span className="font-['Inter_Tight'] font-normal">, enabling payments for export, import, and other transactions in cryptocurrency within the legal framework.</span>
+          {brand.ticker} bridges bank money and blockchains<span className="font-['Inter_Tight'] font-normal">, so companies and people can pay, get paid and settle trade across borders, fully within the legal framework.</span>
         </p>
 
         {/* Benefits Grid */}
