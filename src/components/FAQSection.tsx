@@ -6,11 +6,9 @@ import { LayoutContainer } from "./LayoutContainer";
 function FAQItem({
   question,
   answer,
-  icon,
 }: {
   question: string;
   answer: string;
-  icon: string;
 }) {
   const [isOpen, setIsOpen] = useState(false);
 
@@ -19,6 +17,7 @@ function FAQItem({
       <button
         onClick={() => setIsOpen(!isOpen)}
         className="w-full flex items-start gap-4 sm:gap-6 text-left hover:opacity-80 transition-opacity"
+        aria-expanded={isOpen}
       >
         <div className="flex-1">
           <h4 className="font-['Inter_Tight'] font-bold text-white text-[18px] sm:text-[24px] 2xl:text-[28px] tracking-tight mb-1 sm:mb-2">
@@ -41,19 +40,20 @@ function FAQItem({
 export function FAQSection() {
   const faqs = [
     {
-      question: "What does “Living Dollar” mean?",
-      answer: "It symbolizes the digital evolution of currency. Life USD connects the traditional dirham with blockchain technology, making it “alive” and accessible anywhere in the world.",
-      icon: imgImage29,
+      question: `What is ${brand.ticker}?`,
+      answer: `${brand.ticker} (${brand.token}) is a digital euro on the blockchain. Every token is backed 1:1 by euros held at licensed partner banks, so it keeps a stable value while moving at internet speed.`,
     },
     {
       question: "Where can I buy it?",
-      answer: "You can buy LUSD through partner DEX exchanges using cryptocurrency, or through bank transfer using fiat currency.",
-      icon: imgImage32,
+      answer: `You can buy ${brand.ticker} on partner exchanges with cryptocurrency, or directly via SEPA bank transfer with euros.`,
     },
     {
       question: "How can I be sure the token is backed?",
-      answer: "Yes, LUSD is backed by reserves in regulated UAE banks and includes fast incident support to block compromised assets in case of fraud or theft.",
-      icon: imgImage29,
+      answer: "An independent auditor attests the reserves every month, and the token supply can be checked on-chain at any time. All reports are published in the Legal & Audit section.",
+    },
+    {
+      question: `Is ${brand.name} a real product?`,
+      answer: `No. ${brand.name} is a fictional brand created for a design and front-end portfolio project. No tokens exist and nothing can be bought.`,
     },
   ];
 
@@ -68,7 +68,7 @@ export function FAQSection() {
         {/* FAQ List */}
         <div className="space-y-6 xs:space-y-8 lg:max-w-[1024px] 2xl:max-w-[1200px] mx-auto">
           {faqs.map((faq, index) => (
-            <FAQItem key={index} question={faq.question} answer={faq.answer} icon={faq.icon} />
+            <FAQItem key={index} question={faq.question} answer={faq.answer} />
           ))}
         </div>
       </LayoutContainer>

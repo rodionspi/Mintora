@@ -6,27 +6,64 @@ import imgPartnership from "@/assets/news/partnership.svg";
 import { brand } from "@/config/brand";
 import { LayoutContainer } from "./LayoutContainer";
 
-function NewsCard() {
+type NewsItem = {
+  tag: string;
+  date: string;
+  title: string;
+  excerpt: string;
+  image: string;
+};
+
+// Fictional demo news
+const newsItems: NewsItem[] = [
+  {
+    tag: "Transparency",
+    date: "Dec 2, 2026",
+    title: "November reserve attestation published",
+    excerpt: `An independent audit confirms 102% reserve coverage for every ${brand.ticker} in circulation.`,
+    image: imgReserves,
+  },
+  {
+    tag: "Product",
+    date: "Nov 18, 2026",
+    title: `${brand.ticker} is now live on two more networks`,
+    excerpt: `Holders can move ${brand.ticker} natively across six chains, with the same 1:1 backing on each.`,
+    image: imgNetworks,
+  },
+  {
+    tag: "Partnerships",
+    date: "Oct 29, 2026",
+    title: "Brightwater Bank opens SEPA Instant ramps",
+    excerpt: `Business customers can now mint and redeem ${brand.ticker} directly from their euro accounts.`,
+    image: imgPartnership,
+  },
+];
+
+function NewsCard({ tag, date, title, excerpt, image }: NewsItem) {
   return (
     <div className="relative border border-[rgba(255,255,255,0.1)] bg-[#FFFFFF]/4 rounded-[20px] overflow-hidden xl:overflow-visible mx-auto">
       <div className="relative z-10 p-8 sm:p-10 flex flex-col justify-between h-full gap-4 sm:gap-16 lg:gap-8">
         {/* Image */}
         <div className="w-[200px] h-[133px] sm:w-[213px] sm:h-[133px] lg:w-[336px] lg:h-[190px] xl:w-[280px] 2xl:h-[250px] min-[1670px]:w-[420px] min-[1670px]:h-[350px] bg-white rounded-[24px] overflow-hidden mb-6 xs:mb-8 mx-auto">
-          <img alt="" className="w-full h-full object-cover" src={imgImage44} />
+          <img alt="" className="w-full h-full object-cover" src={image} />
         </div>
 
         {/* Content */}
         <div className="flex-1 flex flex-col gap-2">
+          <p className="font-['Inter_Tight'] font-semibold text-[#FB5D5F] text-[12px] sm:text-[14px] tracking-tight uppercase">
+            {tag} · <time>{date}</time>
+          </p>
+
           <h3 className="font-['Inter_Tight'] font-bold bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent text-[16px] sm:text-[20px] lg:text-[26px] 2xl:text-[28px] tracking-tight mb-3 xs:mb-4 sm:mb-6">
-            Headline
+            {title}
           </h3>
 
           <p className="font-['Inter_Tight'] font-normal text-white text-[14px] sm:text-[16px] 2xl:text-[20px] tracking-tight mb-5 xs:mb-6 sm:mb-8 flex-1">
-            Новости, обновления, движение средств и рыночная активность Life AED в реальном времени.
+            {excerpt}
           </p>
 
           <button className="font-['Inter_Tight'] font-bold text-white text-[14px] sm:text-[16px] 2xl:text-[20px] underline decoration-solid tracking-tight hover:opacity-80 transition-opacity self-start">
-            To explore the document →
+            Read more →
           </button>
         </div>
       </div>
@@ -74,8 +111,6 @@ export function NewsSection() {
     node.scrollBy({ left: delta, behavior: "smooth" });
   };
 
-  const newsItems = Array.from({ length: 3 });
-
   return (
     <section className="relative rounded-t-4xl bg-black py-16 xs:py-20 sm:py-24 m-0">
       <LayoutContainer>
@@ -112,9 +147,9 @@ export function NewsSection() {
             ref={carouselRef}
             className="flex gap-2 xl:justify-center overflow-hidden xl:overflow-visible w-full snap-x snap-mandatory"
           >
-            {newsItems.map((_, idx) => (
-              <div className="snap-start basis-full md:basis-1/2 xl:basis-1/3 shrink-0" data-news-card key={idx}>
-                <NewsCard />
+            {newsItems.map((item) => (
+              <div className="snap-start basis-full md:basis-1/2 xl:basis-1/3 shrink-0" data-news-card key={item.title}>
+                <NewsCard {...item} />
               </div>
             ))}
           </div>
